@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Design Portfolio</title>
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --primary: #2563eb;       /* Blue accent */
+            --dark: #0f172a;          /* Dark background */
+            --light: #f8fafc;         /* Light text */
+            --gray: #94a3b8;          /* Subtitles */
+            --card-bg: #1e293b;       /* Card background */
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            padding: 40px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 1px; }
+        .contact-btn {
+            padding: 10px 20px;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .contact-btn:hover { background: var(--primary); color: white; }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+        .hero p { color: var(--gray); font-size: 1.2rem; max-width: 600px; margin: 0 auto; }
+
+        /* Portfolio Grid */
+        .portfolio-section { padding: 50px 0; }
+        .section-title { margin-bottom: 40px; font-size: 2rem; border-left: 5px solid var(--primary); padding-left: 15px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Project Card */
+        .card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-5px); }
+
+        .card-image {
+            width: 100%;
+            height: 250px;
+            background-color: #334155; /* Placeholder color */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #64748b;
+        }
+        
+        .card-content { padding: 20px; }
+        .project-title { font-size: 1.2rem; margin-bottom: 10px; color: white; }
+        .project-concept { 
+            font-size: 0.9rem; 
+            color: var(--gray); 
+            border-top: 1px solid #334155;
+            padding-top: 10px;
+            margin-top: 10px;
+        }
+        .concept-label {
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid #334155;
+            margin-top: 50px;
+            color: var(--gray);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">MY LOGO STUDIO</div>
+            <a href="mailto:your-email@example.com" class="contact-btn">Hire Me</a>
+        </header>
+
+        <section class="hero">
+            <h1>I Craft Brands, Not Just Logos.</h1>
+            <p>Welcome to my portfolio. I specialize in turning complex ideas into simple, memorable visual identities. Here is a look at my process.</p>
+        </section>
+
+        <section class="portfolio-section">
+            <h2 class="section-title">Recent Work</h2>
+            
+            <div class="grid">
+                
+                <div class="card">
+                    <div class="card-image">
+                        [Logo Image Here]
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-title">Project: "Driven"</h3>
+                        <div class="project-concept">
+                            <span class="concept-label">The Concept:</span>
+                            <p>The client wanted a logo that represented forward momentum. I used sharp angles and italicized typography to create a sense of speed even when the logo is static.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        [Logo Image Here]
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-title">Project: EcoPlumb</h3>
+                        <div class="project-concept">
+                            <span class="concept-label">The Concept:</span>
+                            <p>Merging industrial piping visuals with a leaf icon to represent sustainable plumbing solutions. The green and grey palette reflects the balance of nature and industry.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        [Logo Image Here]
+                    </div>
+                    <div class="card-content">
+                        <h3 class="project-title">Project: TechStart</h3>
+                        <div class="project-concept">
+                            <span class="concept-label">The Concept:</span>
+                            <p>A minimalist approach using negative space to form the letter 'T'. Designed to look good on mobile app icons.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 My Logo Studio. Located in Kenya.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
